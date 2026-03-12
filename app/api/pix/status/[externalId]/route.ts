@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from "next/server"
 
-const BUCKPAY_API_URL = "https://api.realtechdev.com.br"
-const BUCKPAY_TOKEN = "sk_live_090e9c5aa6ca5c73bbe0c27285ba11eb"
-const BUCKPAY_USER_AGENT = "Buckpay API"
+const BUCKPAY_API_URL = process.env.BUCKPAY_API_URL!
+const BUCKPAY_TOKEN = process.env.BUCKPAY_TOKEN!
+const BUCKPAY_USER_AGENT = process.env.BUCKPAY_USER_AGENT ?? "Buckpay API"
 
 export async function GET(
   request: NextRequest,
